@@ -1,0 +1,62 @@
+{
+  "SIM_FULL": [
+    {
+      "entrez_id": "900001",
+      "hugo_symbol": "SIM_A"
+    },
+    {
+      "entrez_id": "900002",
+      "hugo_symbol": "SIM_B"
+    },
+    {
+      "entrez_id": "900003",
+      "hugo_symbol": "SIM_C"
+    },
+    {
+      "entrez_id": "900004",
+      "hugo_symbol": "SIM_D"
+    },
+    {
+      "entrez_id": "900005",
+      "hugo_symbol": "SIM_E"
+    },
+    {
+      "entrez_id": "900006",
+      "hugo_symbol": "SIM_F"
+    },
+    {
+      "entrez_id": "900007",
+      "hugo_symbol": "SIM_G"
+    },
+    {
+      "entrez_id": "900008",
+      "hugo_symbol": "SIM_H"
+    }
+  ],
+  "SIM_SHORT": [
+    {
+      "entrez_id": "900001",
+      "hugo_symbol": "SIM_A"
+    },
+    {
+      "entrez_id": "900002",
+      "hugo_symbol": "SIM_B"
+    },
+    {
+      "entrez_id": "900003",
+      "hugo_symbol": "SIM_C"
+    },
+    {
+      "entrez_id": "900004",
+      "hugo_symbol": "SIM_D"
+    },
+    {
+      "entrez_id": "900005",
+      "hugo_symbol": "SIM_E"
+    },
+    {
+      "entrez_id": "900006",
+      "hugo_symbol": "SIM_F"
+    }
+  ]
+}

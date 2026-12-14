@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite OncoContext and the original cohort studies when using this software."
+title: OncoContext
+version: 0.1.1
+license: MIT
+type: software
+authors:
+  - family-names: Fardin
+    given-names: Fahad

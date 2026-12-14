@@ -1,0 +1,284 @@
+{
+  "cohorts": {
+    "synthetic_1": {
+      "mutation_rows": 711,
+      "off_panel_rows": 0,
+      "off_panel_symbols": {},
+      "alias_rows_changed_in_input": 0,
+      "outside_universe_rows": 0,
+      "dedup_reference_agreement": null,
+      "samples": 255,
+      "patients": 240,
+      "known_subtype_patients": 221,
+      "universe_genes": 8,
+      "panel_sizes": {
+        "SIM_SHORT": 6,
+        "SIM_FULL": 8
+      },
+      "median_universe_burden": 3.0,
+      "median_reported_total": 3.0,
+      "long_gene_mutated_patients": {}
+    },
+    "synthetic_2": {
+      "mutation_rows": 720,
+      "off_panel_rows": 0,
+      "off_panel_symbols": {},
+      "alias_rows_changed_in_input": 0,
+      "outside_universe_rows": 0,
+      "dedup_reference_agreement": null,
+      "samples": 255,
+      "patients": 240,
+      "known_subtype_patients": 221,
+      "universe_genes": 8,
+      "panel_sizes": {
+        "SIM_SHORT": 6,
+        "SIM_FULL": 8
+      },
+      "median_universe_burden": 3.0,
+      "median_reported_total": 3.0,
+      "long_gene_mutated_patients": {}
+    },
+    "synthetic_3": {
+      "mutation_rows": 730,
+      "off_panel_rows": 0,
+      "off_panel_symbols": {},
+      "alias_rows_changed_in_input": 0,
+      "outside_universe_rows": 0,
+      "dedup_reference_agreement": null,
+      "samples": 255,
+      "patients": 240,
+      "known_subtype_patients": 221,
+      "universe_genes": 8,
+      "panel_sizes": {
+        "SIM_SHORT": 6,
+        "SIM_FULL": 8
+      },
+      "median_universe_burden": 3.0,
+      "median_reported_total": 3.0,
+      "long_gene_mutated_patients": {}
+    }
+  },
+  "significant": {
+    "synthetic_1": {
+      "naive": 3,
+      "dedup": 3,
+      "masked": 3,
+      "burden": 3,
+      "cmh": 3,
+      "joint": 4
+    },
+    "synthetic_2": {
+      "naive": 2,
+      "dedup": 2,
+      "masked": 2,
+      "burden": 2,
+      "cmh": 2,
+      "joint": 2
+    },
+    "synthetic_3": {
+      "naive": 3,
+      "dedup": 3,
+      "masked": 3,
+      "burden": 3,
+      "cmh": 3,
+      "joint": 3
+    }
+  },
+  "categories": {
+    "synthetic_1": {
+      "Not significant at masked layer": 25,
+      "Robust": 3
+    },
+    "synthetic_2": {
+      "Not significant at masked layer": 26,
+      "Robust": 2
+    },
+    "synthetic_3": {
+      "Not significant at masked layer": 25,
+      "Robust": 3
+    }
+  },
+  "pairs": 84,
+  "replication": [
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_2",
+      "layer": "naive",
+      "shared_estimable": 28,
+      "union_significant": 3,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_2",
+      "layer": "dedup",
+      "shared_estimable": 28,
+      "union_significant": 3,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_2",
+      "layer": "masked",
+      "shared_estimable": 28,
+      "union_significant": 3,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_2",
+      "layer": "burden",
+      "shared_estimable": 28,
+      "union_significant": 3,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_2",
+      "layer": "cmh",
+      "shared_estimable": 28,
+      "union_significant": 3,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_2",
+      "layer": "joint",
+      "shared_estimable": 28,
+      "union_significant": 4,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_3",
+      "layer": "naive",
+      "shared_estimable": 28,
+      "union_significant": 4,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_3",
+      "layer": "dedup",
+      "shared_estimable": 28,
+      "union_significant": 4,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_3",
+      "layer": "masked",
+      "shared_estimable": 28,
+      "union_significant": 4,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_3",
+      "layer": "burden",
+      "shared_estimable": 28,
+      "union_significant": 4,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_3",
+      "layer": "cmh",
+      "shared_estimable": 28,
+      "union_significant": 4,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_1",
+      "study_b": "synthetic_3",
+      "layer": "joint",
+      "shared_estimable": 28,
+      "union_significant": 5,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_2",
+      "study_b": "synthetic_3",
+      "layer": "naive",
+      "shared_estimable": 28,
+      "union_significant": 3,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_2",
+      "study_b": "synthetic_3",
+      "layer": "dedup",
+      "shared_estimable": 28,
+      "union_significant": 3,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_2",
+      "study_b": "synthetic_3",
+      "layer": "masked",
+      "shared_estimable": 28,
+      "union_significant": 3,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_2",
+      "study_b": "synthetic_3",
+      "layer": "burden",
+      "shared_estimable": 28,
+      "union_significant": 3,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_2",
+      "study_b": "synthetic_3",
+      "layer": "cmh",
+      "shared_estimable": 28,
+      "union_significant": 3,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    },
+    {
+      "study_a": "synthetic_2",
+      "study_b": "synthetic_3",
+      "layer": "joint",
+      "shared_estimable": 28,
+      "union_significant": 3,
+      "same_direction_significant": 2,
+      "opposite_direction_significant": 0,
+      "replicated_pairs": "SIM_A::SIM_B;SIM_C::SIM_D"
+    }
+  ]
+}

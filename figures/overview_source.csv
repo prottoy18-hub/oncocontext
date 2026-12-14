@@ -1,0 +1,46 @@
+panel,cohort,measure,value,pair,q
+a,synthetic_1,samples,255.0,,
+a,synthetic_1,patients,240.0,,
+a,synthetic_1,known_subtype_patients,221.0,,
+a,synthetic_2,samples,255.0,,
+a,synthetic_2,patients,240.0,,
+a,synthetic_2,known_subtype_patients,221.0,,
+a,synthetic_3,samples,255.0,,
+a,synthetic_3,patients,240.0,,
+a,synthetic_3,known_subtype_patients,221.0,,
+b,synthetic_1,naive,3.0,,
+b,synthetic_1,dedup,3.0,,
+b,synthetic_1,masked,3.0,,
+b,synthetic_1,burden,3.0,,
+b,synthetic_1,cmh,3.0,,
+b,synthetic_1,joint,4.0,,
+b,synthetic_2,naive,2.0,,
+b,synthetic_2,dedup,2.0,,
+b,synthetic_2,masked,2.0,,
+b,synthetic_2,burden,2.0,,
+b,synthetic_2,cmh,2.0,,
+b,synthetic_2,joint,2.0,,
+b,synthetic_3,naive,3.0,,
+b,synthetic_3,dedup,3.0,,
+b,synthetic_3,masked,3.0,,
+b,synthetic_3,burden,3.0,,
+b,synthetic_3,cmh,3.0,,
+b,synthetic_3,joint,3.0,,
+c,synthetic_1,naive,3.438121112391885,SIM_A::SIM_B,1.1667187539065638e-16
+c,synthetic_1,dedup,3.415037499278844,SIM_A::SIM_B,1.5135198682159972e-15
+c,synthetic_1,masked,3.415037499278844,SIM_A::SIM_B,1.5135198682159972e-15
+c,synthetic_1,burden,3.4413384533760167,SIM_A::SIM_B,5.199574776335576e-16
+c,synthetic_1,cmh,3.322954855012505,SIM_A::SIM_B,1.0416314748726806e-11
+c,synthetic_1,joint,3.415169226284358,SIM_A::SIM_B,5.452286263641229e-12
+c,synthetic_1,naive,-4.124795625952653,SIM_C::SIM_D,1.066182540845982e-19
+c,synthetic_1,dedup,-4.144285180284213,SIM_C::SIM_D,5.15627716180399e-19
+c,synthetic_1,masked,-4.144285180284213,SIM_C::SIM_D,5.15627716180399e-19
+c,synthetic_1,burden,-4.198911033854939,SIM_C::SIM_D,8.488957019722402e-20
+c,synthetic_1,cmh,-3.972650049732148,SIM_C::SIM_D,1.1242301752056936e-15
+c,synthetic_1,joint,-4.099266761406042,SIM_C::SIM_D,1.3275503963727218e-17
+d,synthetic_1 / synthetic_2,naive,2.0,,
+d,synthetic_1 / synthetic_2,joint,2.0,,
+d,synthetic_1 / synthetic_3,naive,2.0,,
+d,synthetic_1 / synthetic_3,joint,2.0,,
+d,synthetic_2 / synthetic_3,naive,2.0,,
+d,synthetic_2 / synthetic_3,joint,2.0,,

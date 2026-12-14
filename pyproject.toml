@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "oncocontext"
+version = "0.1.1"
+description = "Auditable context sensitivity of somatic mutation associations"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.14"
+dependencies = ["numpy>=1.26,<3", "pandas>=2.2,<4", "scipy>=1.13,<2"]
+authors = [{name="Fahad Fardin"}]
+[project.optional-dependencies]
+test = ["pytest>=8,<10", "PyYAML>=6,<7", "matplotlib>=3.8,<4"]
+[project.scripts]
+oncocontext = "oncocontext.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+oncocontext = ["data/*.json", "data/*.csv", "data/cohorts/*.csv"]

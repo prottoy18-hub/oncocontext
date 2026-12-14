@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+ci-results/
+verification-*/
+verification-demo/
+verification-figures/
+verification-docs/
+my-demo/
+my-audit/
+private-data/
+private-results/
+private-visuals/

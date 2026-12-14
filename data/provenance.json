@@ -1,0 +1,34 @@
+{
+  "source_bundle_sha256": "02c525bfbbfe1032fb77d1d5fcf0155326d184e64eb10774d20ced697ef43c1d",
+  "original_release_sha256": "4718bc46a329a13bf35154f9e3d7a5efd93c60bda826831ae2e1060eccf8e861",
+  "studies": {
+    "brca_metabric": {
+      "url": "https://datahub.assets.cbioportal.org/brca_metabric.tar.gz",
+      "tar_bytes": 510321901,
+      "tar_sha256": "6d4683477d6b37a2d7edbedc0df610f67bc456f99e5e1bef6219f37b633a55f7"
+    },
+    "breast_msk_2018": {
+      "url": "https://datahub.assets.cbioportal.org/breast_msk_2018.tar.gz",
+      "tar_bytes": 2229220,
+      "tar_sha256": "0937bf0568135c3f01b365d7d66744875329e98107fd90659e70a24cb06328ab"
+    },
+    "brca_tcga_pan_can_atlas_2018": {
+      "url": "https://datahub.assets.cbioportal.org/brca_tcga_pan_can_atlas_2018.tar.gz",
+      "tar_bytes": 509170131,
+      "tar_sha256": "c8c34d25ebe853745592747f2b9c4906fdca7c06445fb6cc33a6d9514ab20a38"
+    }
+  },
+  "processed_input_sha256": {
+    "pairs.csv": "36b81ac35ccf06f5a096ab26dc711e20c7a6ecc93aa1e91b09e9d7c4effc351e",
+    "panel_definitions.json": "b25eef0974fb4874f934293235860010544e1cfdfd04079dbed874522d46a921",
+    "cohorts/brca_metabric_driver_mutations.csv": "6ef31eb56638055dd9b401649c3c5738b3b2184b238d20cd4daf32b0551af64e",
+    "cohorts/brca_tcga_pan_can_atlas_2018_driver_mutations.csv": "5a69c3fc457f0d6cf0bff29ffdc3f2967213b2459ad77129184932cd2c2d19ac",
+    "cohorts/brca_metabric_samples.csv": "385eee91da2f2c798beabd62cfb255599302cd5ce71445c1710e52be6d94ef4c",
+    "cohorts/brca_tcga_pan_can_atlas_2018_samples.csv": "d6175140a74b3a08027c320e801a625cd077496ecf87161f7f32d9f4d9c29108",
+    "cohorts/breast_msk_2018_samples.csv": "b484426ca586fdd39429b85684ec328dd84a518eb8f34f3968caf268394a2c14",
+    "cohorts/breast_msk_2018_driver_mutations.csv": "75339bcebefb91f8a20b0784dc3e24c1fcad562b60d88cc32443d00b760f5e60"
+  },
+  "upstream_hash_status": "Recorded fingerprints; upstream archives were not independently rehashed.",
+  "derivation": "Processed snapshot hashes identify the analysis inputs. The original raw-to-processed workflow is not included.",
+  "attribution": "cBioPortal DataHub and original study authors; see DATA_NOTICE.md."
+}
